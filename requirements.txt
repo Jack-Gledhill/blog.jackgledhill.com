@@ -45,6 +45,6 @@ requests==2.33.0
 six==1.17.0
 smmap==5.0.2
 tinycss2==1.4.0
-urllib3==2.6.3
+urllib3==2.7.0
 watchdog==6.0.0
 webencodings==0.5.1
